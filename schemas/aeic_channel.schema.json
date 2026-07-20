@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AEIC Channel",
+  "type": "object",
+  "required": ["channel", "artifact", "target", "coupling", "recoupling", "failures"],
+  "properties": {
+    "channel": {"type": "string"},
+    "artifact": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "target": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "coupling": {"type": "string"},
+    "recoupling": {"type": "string"},
+    "verifier": {"type": "array", "items": {"type": "string"}},
+    "failures": {"type": "array", "items": {"type": "string"}, "minItems": 1}
+  }
+}

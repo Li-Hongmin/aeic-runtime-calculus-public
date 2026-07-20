@@ -1,0 +1,16 @@
+{
+  "benchmark": "corpus_hygiene",
+  "input_columns": [
+    "K_T",
+    "K_F",
+    "K_U_labeled",
+    "K_U_unlabeled",
+    "K_O"
+  ],
+  "output_metrics": [
+    "R_K"
+  ],
+  "primary_output": "R_K",
+  "runtime_target": "four-stock corpus reliability",
+  "synthetic_status": true
+}

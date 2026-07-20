@@ -1,0 +1,56 @@
+{
+  "education_coupling": {
+    "benchmark_name": "education_coupling",
+    "rows": 160,
+    "rho_edu": 0.531134,
+    "I_tilde_edu": 0.248928,
+    "primary_output": "rho_edu, I_tilde_edu",
+    "runtime_target": "education channel coupling",
+    "synthetic_status": true
+  },
+  "verification_queue": {
+    "benchmark_name": "verification_queue",
+    "rows": 80,
+    "max_rho_Q": 2.706535,
+    "queue_instability_seen": true,
+    "primary_output": "rho_Q",
+    "runtime_target": "verification queue saturation",
+    "synthetic_status": true
+  },
+  "career_proxy": {
+    "benchmark_name": "career_proxy",
+    "rows": 140,
+    "mean_CVI": 0.113183,
+    "I_CV_Ability": 0.029911,
+    "primary_output": "CVI, I(CV;Ability)",
+    "runtime_target": "career proxy coupling",
+    "synthetic_status": true
+  },
+  "platform_capture": {
+    "benchmark_name": "platform_capture",
+    "rows": 96,
+    "max_PCI": 0.765375,
+    "mean_PCI": 0.39649,
+    "primary_output": "PCI",
+    "runtime_target": "platform capture index",
+    "synthetic_status": true
+  },
+  "corpus_hygiene": {
+    "benchmark_name": "corpus_hygiene",
+    "rows": 100,
+    "min_R_K": 0.56377,
+    "final_R_K": 0.56377,
+    "primary_output": "R_K",
+    "runtime_target": "four-stock corpus reliability",
+    "synthetic_status": true
+  },
+  "failure_propagation": {
+    "benchmark_name": "failure_propagation",
+    "rows": 70,
+    "max_R_AEIC": 0.758799,
+    "unstable_seen": false,
+    "primary_output": "R_AEIC",
+    "runtime_target": "multiplex failure propagation",
+    "synthetic_status": true
+  }
+}

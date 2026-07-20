@@ -1,0 +1,33 @@
+{
+  "channel": "Education",
+  "artifact": [
+    "Grade",
+    "Assignment"
+  ],
+  "target": [
+    "Framing",
+    "Verification",
+    "Reconstruction",
+    "Responsibility"
+  ],
+  "runtime_objects": {
+    "compiler": "ArtifactCompiler_edu",
+    "coupling": "rho_edu",
+    "recoupling": "C_edu",
+    "integrity": "I_tilde_edu",
+    "verification_kernel": "K_edu"
+  },
+  "verifier": [
+    "OralDefense",
+    "ProcessTrace",
+    "TransferTask"
+  ],
+  "failure_modes": [
+    "FM-2",
+    "FM-agency-atrophy"
+  ],
+  "source_failures": [
+    "TargetCollapse",
+    "AgencyAtrophy"
+  ]
+}

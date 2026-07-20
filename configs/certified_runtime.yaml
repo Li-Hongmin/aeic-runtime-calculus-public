@@ -1,0 +1,10 @@
+{
+  "name": "AEIC Certified Runtime",
+  "extends": "aeic_full_runtime",
+  "simulation": {
+    "scenario": "certified",
+    "horizon": 10.0,
+    "dt": 0.5
+  },
+  "initial_failures": ["FM-3"]
+}

@@ -1,0 +1,42 @@
+name: runtime-reproducibility
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.11.14"
+          enable-cache: true
+
+      - name: Install locked environment
+        run: uv sync --frozen --group dev
+
+      - name: Run public test surface
+        run: uv run --frozen pytest -q
+
+      - name: Reproduce integrated runtime
+        run: |
+          output_dir="${RUNNER_TEMP}/aeic-full-stack"
+          uv run --frozen python scripts/run_aeic_full_stack.py \
+            configs/aeic_full_runtime.yaml \
+            --output-dir "${output_dir}"
+          uv run --frozen python scripts/check_manuscript_runtime_sync.py \
+            --output-dir "${output_dir}"
+          for artifact in \
+            compiled_runtime.json \
+            type_safety_report.json \
+            failure_report.json \
+            benchmark_report.json \
+            simulation_report.json; do
+            cmp "${output_dir}/${artifact}" "outputs/full_stack/${artifact}"
+          done

@@ -1,0 +1,16 @@
+digraph runtime_component_graph {
+  rankdir=LR;
+  "AEIC-DSL" -> "Compile";
+  "Compile" -> "Channels";
+  "Compile" -> "Compilers";
+  "Compile" -> "Kernels";
+  "Compile" -> "FailureDetectors";
+  "Channels" -> "RuntimeStep";
+  "Compilers" -> "RuntimeStep";
+  "Kernels" -> "RuntimeStep";
+  "Memory" -> "RuntimeStep";
+  "Operators" -> "RuntimeStep";
+  "RuntimeStep" -> "FailureDetection";
+  "FailureDetection" -> "Benchmarks";
+  "RuntimeStep" -> "WorldSimulation";
+}

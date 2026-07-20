@@ -1,0 +1,28 @@
+{
+  "initial": [
+    "FM-1",
+    "FM-10",
+    "FM-2",
+    "FM-7"
+  ],
+  "closure": [
+    "FM-1",
+    "FM-10",
+    "FM-2",
+    "FM-5",
+    "FM-7",
+    "LegacyInstitutionBypass"
+  ],
+  "fired_rules": [
+    [
+      "FM-1",
+      "FM-2",
+      "FM-5"
+    ],
+    [
+      "FM-7",
+      "FM-10",
+      "LegacyInstitutionBypass"
+    ]
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AEIC Failure",
+  "type": "object",
+  "required": ["id", "name", "trigger", "state_variable"],
+  "properties": {
+    "id": {"type": "string"},
+    "name": {"type": "string"},
+    "trigger": {"type": "string"},
+    "state_variable": {"type": "string"},
+    "propagation": {"type": "array", "items": {"type": "string"}}
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "median_collapse_time": 19.0,
+  "median_final_integrity": 9.367108989458636e-17,
+  "median_max_acr": 0.39223481497962354,
+  "median_recoupling_among_crossed": 1.1202594865357245,
+  "pathway_counts": {
+    "education": 2,
+    "metric": 2,
+    "recoupled": 7,
+    "review": 237,
+    "trust": 152
+  },
+  "synthetic_threshold_fraction": 0.9275,
+  "threshold": 0.25,
+  "worlds": 400
+}

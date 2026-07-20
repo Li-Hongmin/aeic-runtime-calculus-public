@@ -1,0 +1,18 @@
+channel: Education
+artifact:
+  - Grade
+  - Assignment
+target:
+  - Framing
+  - Verification
+  - Reconstruction
+  - Responsibility
+coupling: rho_edu
+recoupling: C_edu
+verifier:
+  - OralDefense
+  - ProcessTrace
+  - TransferTask
+failures:
+  - TargetCollapse
+  - AgencyAtrophy

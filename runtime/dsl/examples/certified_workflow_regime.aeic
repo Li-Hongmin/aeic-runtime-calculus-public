@@ -1,0 +1,6 @@
+regime: CertifiedWorkflow
+effects:
+  - increases C_publication
+  - decreases Gamma_review
+  - increases PlatformCapture
+  - decreases UnformalizedKnowledge

@@ -1,0 +1,38 @@
+{
+  "education_coupling": {
+    "rows": 160,
+    "columns": 8,
+    "path": "benchmarks/education_coupling/synthetic.csv",
+    "mean_first_numeric": 80.60682521307913
+  },
+  "verification_queue": {
+    "rows": 80,
+    "columns": 6,
+    "path": "benchmarks/verification_queue/synthetic.csv",
+    "mean_first_numeric": 88.71639929285627
+  },
+  "career_proxy": {
+    "rows": 140,
+    "columns": 7,
+    "path": "benchmarks/career_proxy/synthetic.csv",
+    "mean_first_numeric": 6.706243057378291
+  },
+  "platform_capture": {
+    "rows": 96,
+    "columns": 6,
+    "path": "benchmarks/platform_capture/synthetic.csv",
+    "mean_first_numeric": 0.6
+  },
+  "corpus_hygiene": {
+    "rows": 100,
+    "columns": 6,
+    "path": "benchmarks/corpus_hygiene/synthetic.csv",
+    "mean_first_numeric": 179.2
+  },
+  "failure_propagation": {
+    "rows": 70,
+    "columns": 6,
+    "path": "benchmarks/failure_propagation/synthetic.csv",
+    "mean_first_numeric": 0.41135229918852634
+  }
+}

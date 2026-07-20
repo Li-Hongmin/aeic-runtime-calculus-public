@@ -1,0 +1,52 @@
+{
+  "artifact_flood": {
+    "collapse_time": 3.1,
+    "final_corpus_reliability": 0.054315665166930725,
+    "final_expertise": 0.02,
+    "final_integrity": 0.0,
+    "final_review_capacity": 0.04828583946801335,
+    "final_trust": 0.0,
+    "max_acr": 1.1390927969850464,
+    "min_integrity": 0.0
+  },
+  "baseline": {
+    "collapse_time": 6.300000000000001,
+    "final_corpus_reliability": 0.15582761933292683,
+    "final_expertise": 0.02,
+    "final_integrity": 0.0,
+    "final_review_capacity": 0.09594228036968513,
+    "final_trust": 0.0,
+    "max_acr": 0.7290145279855362,
+    "min_integrity": 0.0
+  },
+  "certified": {
+    "collapse_time": null,
+    "final_corpus_reliability": 0.9939251952697515,
+    "final_expertise": 1.1773708496608832,
+    "final_integrity": 0.4692311589098503,
+    "final_review_capacity": 1.5283168620695862,
+    "final_trust": 1.0,
+    "max_acr": 0.26464453962259304,
+    "min_integrity": 0.4692311589098503
+  },
+  "controlled": {
+    "collapse_time": null,
+    "final_corpus_reliability": 0.9912725703059403,
+    "final_expertise": 0.9235010654882624,
+    "final_integrity": 0.2649432750650766,
+    "final_review_capacity": 1.2444457928747796,
+    "final_trust": 0.9706335173915871,
+    "max_acr": 0.3125786814795636,
+    "min_integrity": 0.2649432750650766
+  },
+  "education_collapse": {
+    "collapse_time": 4.2,
+    "final_corpus_reliability": 0.07931033615400741,
+    "final_expertise": 0.02,
+    "final_integrity": 0.0,
+    "final_review_capacity": 0.045042974207381396,
+    "final_trust": 0.0,
+    "max_acr": 0.9748457128869176,
+    "min_integrity": 0.0
+  }
+}

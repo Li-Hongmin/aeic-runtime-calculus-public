@@ -1,0 +1,18 @@
+{
+  "benchmark": "education_coupling",
+  "input_columns": [
+    "WrittenScore",
+    "OralReconstruction",
+    "ErrorDetection",
+    "Transfer",
+    "AIUsage"
+  ],
+  "output_metrics": [
+    "rho_edu",
+    "I_tilde_edu",
+    "written_oral_gap"
+  ],
+  "primary_output": "rho_edu, I_tilde_edu",
+  "runtime_target": "education channel coupling",
+  "synthetic_status": true
+}

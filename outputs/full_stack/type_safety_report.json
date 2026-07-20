@@ -1,0 +1,19 @@
+{
+  "well_typed": true,
+  "channels": [
+    "Education",
+    "Publication",
+    "Career"
+  ],
+  "runtime_coordinates": [
+    "integrity",
+    "coupling",
+    "recoupling",
+    "target_drift",
+    "corpus",
+    "failure_matrix",
+    "responsibility",
+    "trust",
+    "platform"
+  ]
+}

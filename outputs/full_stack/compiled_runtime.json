@@ -1,0 +1,246 @@
+{
+  "name": "AEIC Full Runtime",
+  "channels": [
+    {
+      "channel": "Education",
+      "artifact": [
+        "Grade",
+        "Assignment"
+      ],
+      "target": [
+        "Framing",
+        "Verification",
+        "Reconstruction",
+        "Responsibility"
+      ],
+      "runtime_objects": {
+        "compiler": "ArtifactCompiler_edu",
+        "coupling": "rho_edu",
+        "recoupling": "C_edu",
+        "integrity": "I_tilde_edu",
+        "verification_kernel": "K_edu"
+      },
+      "verifier": [
+        "OralDefense",
+        "ProcessTrace",
+        "TransferTask"
+      ],
+      "failure_modes": [
+        "FM-2",
+        "FM-agency-atrophy"
+      ],
+      "source_failures": [
+        "TargetCollapse",
+        "AgencyAtrophy"
+      ]
+    },
+    {
+      "channel": "Publication",
+      "artifact": [
+        "Paper",
+        "Dataset",
+        "Code"
+      ],
+      "target": [
+        "Truth",
+        "Novelty",
+        "Validity"
+      ],
+      "runtime_objects": {
+        "compiler": "ArtifactCompiler_pub",
+        "coupling": "rho_pub",
+        "recoupling": "C_pub",
+        "integrity": "I_tilde_pub",
+        "verification_kernel": "K_pub"
+      },
+      "verifier": [
+        "PeerReview",
+        "Replication",
+        "Certificate"
+      ],
+      "failure_modes": [
+        "FM-1",
+        "FM-3",
+        "FM-4"
+      ],
+      "source_failures": [
+        "ProxyDecoupling",
+        "VerificationOverload",
+        "CorpusAutotoxicity"
+      ]
+    },
+    {
+      "channel": "Career",
+      "artifact": [
+        "CV",
+        "Citations",
+        "Grants",
+        "Letters"
+      ],
+      "target": [
+        "Ability",
+        "Contribution",
+        "Judgment"
+      ],
+      "runtime_objects": {
+        "compiler": "ArtifactCompiler_career",
+        "coupling": "rho_career",
+        "recoupling": "C_career",
+        "integrity": "I_tilde_career",
+        "verification_kernel": "K_career"
+      },
+      "verifier": [
+        "LiveProblemSolving",
+        "ResearchDefense"
+      ],
+      "failure_modes": [
+        "FM-5",
+        "FM-6"
+      ],
+      "source_failures": [
+        "CareerProxyCorruption",
+        "GoodhartCouplingErosion"
+      ]
+    }
+  ],
+  "regime": {
+    "regime": "CertifiedWorkflow",
+    "operator": "r_certifiedworkflow",
+    "effects": [
+      "increases C_publication",
+      "decreases Gamma_review",
+      "increases PlatformCapture"
+    ]
+  },
+  "platform": {
+    "platform": "AI-NativePlatform",
+    "controls": {
+      "generation": 0.82,
+      "verification": 0.64,
+      "ranking": 0.76,
+      "credentialing": 0.58
+    },
+    "index": "PCI",
+    "dependency": 0.72,
+    "PCI": 0.504
+  },
+  "benchmarks": [
+    "education_coupling",
+    "verification_queue",
+    "career_proxy",
+    "platform_capture",
+    "corpus_hygiene",
+    "failure_propagation"
+  ],
+  "benchmark_contracts": [
+    {
+      "benchmark": "education_coupling",
+      "inputs": [
+        "WrittenScore",
+        "OralReconstruction",
+        "ErrorDetection",
+        "Transfer",
+        "AIUsage"
+      ],
+      "outputs": [
+        "rho_edu",
+        "I_tilde_edu",
+        "written_oral_gap"
+      ],
+      "primary_output": "rho_edu, I_tilde_edu",
+      "runtime_target": "education channel coupling",
+      "synthetic_status": true
+    },
+    {
+      "benchmark": "verification_queue",
+      "inputs": [
+        "ArrivalRate",
+        "ServiceRate",
+        "ReviewDelay",
+        "CorrectionDelay"
+      ],
+      "outputs": [
+        "rho_Q",
+        "QueueInstability"
+      ],
+      "primary_output": "rho_Q",
+      "runtime_target": "verification queue saturation",
+      "synthetic_status": true
+    },
+    {
+      "benchmark": "career_proxy",
+      "inputs": [
+        "CVLength",
+        "Publications",
+        "Citations",
+        "LiveProblemSolving",
+        "LaterDiscovery"
+      ],
+      "outputs": [
+        "CVI",
+        "I_CV_Ability"
+      ],
+      "primary_output": "CVI, I(CV;Ability)",
+      "runtime_target": "career proxy coupling",
+      "synthetic_status": true
+    },
+    {
+      "benchmark": "platform_capture",
+      "inputs": [
+        "GenerationControl",
+        "VerificationControl",
+        "RankingControl",
+        "CredentialingControl",
+        "Dependency"
+      ],
+      "outputs": [
+        "PCI"
+      ],
+      "primary_output": "PCI",
+      "runtime_target": "platform capture index",
+      "synthetic_status": true
+    },
+    {
+      "benchmark": "corpus_hygiene",
+      "inputs": [
+        "K_T",
+        "K_F",
+        "K_U_labeled",
+        "K_U_unlabeled",
+        "K_O"
+      ],
+      "outputs": [
+        "R_K"
+      ],
+      "primary_output": "R_K",
+      "runtime_target": "four-stock corpus reliability",
+      "synthetic_status": true
+    },
+    {
+      "benchmark": "failure_propagation",
+      "inputs": [
+        "z_edu",
+        "z_corpus",
+        "z_review",
+        "z_career"
+      ],
+      "outputs": [
+        "R_AEIC"
+      ],
+      "primary_output": "R_AEIC",
+      "runtime_target": "multiplex failure propagation",
+      "synthetic_status": true
+    }
+  ],
+  "initial_failures": [
+    "FM-1",
+    "FM-2",
+    "FM-7",
+    "FM-10"
+  ],
+  "simulation": {
+    "scenario": "baseline",
+    "horizon": 8.0,
+    "dt": 0.5
+  }
+}

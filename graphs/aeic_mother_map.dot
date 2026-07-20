@@ -1,0 +1,27 @@
+digraph aeic_mother_map {
+  rankdir=LR;
+  "AEIC Runtime Calculus" -> "Theory Core";
+  "Theory Core" -> "Proxy Transition";
+  "Theory Core" -> "Recoupling Scarcity";
+  "Theory Core" -> "Observability Collapse";
+  "Theory Core" -> "Rate-Distortion Certification";
+  "Theory Core" -> "Multiplex Collapse";
+  "AEIC Runtime Calculus" -> "Runtime Stack";
+  "Runtime Stack" -> "DSL";
+  "Runtime Stack" -> "Compiler";
+  "Runtime Stack" -> "Step Function";
+  "Runtime Stack" -> "Failure Algebra";
+  "AEIC Runtime Calculus" -> "Benchmarks";
+  "Benchmarks" -> "Education Coupling";
+  "Benchmarks" -> "Verification Queue";
+  "Benchmarks" -> "Career Proxy";
+  "Benchmarks" -> "Platform Capture";
+  "AEIC Runtime Calculus" -> "Simulators";
+  "Simulators" -> "Scenario Simulator";
+  "Simulators" -> "Academic Futures Simulator";
+  "Simulators" -> "World Academic Futures Simulator";
+  "AEIC Runtime Calculus" -> "Derivative Manuscripts";
+  "Derivative Manuscripts" -> "Full Runtime Calculus";
+  "Derivative Manuscripts" -> "Mathematical Core";
+  "Derivative Manuscripts" -> "Empirical Calibration";
+}

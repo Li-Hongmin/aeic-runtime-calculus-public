@@ -1,0 +1,16 @@
+{
+  "benchmark": "verification_queue",
+  "input_columns": [
+    "ArrivalRate",
+    "ServiceRate",
+    "ReviewDelay",
+    "CorrectionDelay"
+  ],
+  "output_metrics": [
+    "rho_Q",
+    "QueueInstability"
+  ],
+  "primary_output": "rho_Q",
+  "runtime_target": "verification queue saturation",
+  "synthetic_status": true
+}

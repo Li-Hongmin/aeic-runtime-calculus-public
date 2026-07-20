@@ -1,0 +1,10 @@
+{
+  "name": "AEIC Platform Absorption Runtime",
+  "extends": "aeic_full_runtime",
+  "simulation": {
+    "scenario": "artifact_flood",
+    "horizon": 10.0,
+    "dt": 0.5
+  },
+  "initial_failures": ["FM-7", "FM-10", "FM-6"]
+}

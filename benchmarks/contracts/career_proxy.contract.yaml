@@ -1,0 +1,17 @@
+{
+  "benchmark": "career_proxy",
+  "input_columns": [
+    "CVLength",
+    "Publications",
+    "Citations",
+    "LiveProblemSolving",
+    "LaterDiscovery"
+  ],
+  "output_metrics": [
+    "CVI",
+    "I_CV_Ability"
+  ],
+  "primary_output": "CVI, I(CV;Ability)",
+  "runtime_target": "career proxy coupling",
+  "synthetic_status": true
+}

@@ -1,0 +1,16 @@
+{
+  "benchmark": "platform_capture",
+  "input_columns": [
+    "GenerationControl",
+    "VerificationControl",
+    "RankingControl",
+    "CredentialingControl",
+    "Dependency"
+  ],
+  "output_metrics": [
+    "PCI"
+  ],
+  "primary_output": "PCI",
+  "runtime_target": "platform capture index",
+  "synthetic_status": true
+}

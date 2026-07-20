@@ -1,0 +1,41 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# LaTeX intermediate files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.synctex.gz
+*.toc
+
+# Local virtual environments
+.venv/
+venv/
+
+# Generated KDP conversion workspaces (release artifacts remain tracked)
+publication/kdp/build/
+!publication/kdp/build/
+publication/kdp/build/*
+!publication/kdp/build/cover_dimensions.tex
+publication/kdp/ebook_media/
+publication/kdp/aeic_kdp_ebook_cover.pdf
+
+# Private/local audit caches and disposable QA renders
+tmp/
+outputs/full_stack-smoke/
+
+# Keep the canonical proof PDF, not its LaTeX working files
+build/monograph/*
+!build/monograph/aeic_monograph.pdf
+
+# Stage 6 process-record build files (keep the reviewed final PDF)
+output/pdf/*
+!output/pdf/paper_creation_process_zh.pdf

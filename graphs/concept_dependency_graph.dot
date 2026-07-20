@@ -1,0 +1,16 @@
+digraph concept_dependency_graph {
+  rankdir=LR;
+  "CheapArtifactGeneration" -> "ProxyDecoupling";
+  "ProxyDecoupling" -> "ObservabilityCollapse";
+  "ObservabilityCollapse" -> "SignalCollapse";
+  "ProxyDecoupling" -> "GoodhartField";
+  "GoodhartField" -> "CouplingErosion";
+  "CouplingErosion" -> "SignalCollapse";
+  "EducationTargetCollapse" -> "ExpertiseDecline";
+  "ExpertiseDecline" -> "VerificationQueueInstability";
+  "VerificationQueueInstability" -> "CorpusAutotoxicity";
+  "CorpusAutotoxicity" -> "EducationTargetCollapse";
+  "PlatformCapture" -> "PlatformGoodhartField";
+  "PlatformGoodhartField" -> "ResponsibilityMismatch";
+  "ResponsibilityMismatch" -> "LegitimacyCollapse";
+}

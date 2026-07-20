@@ -1,0 +1,5 @@
+platform: AI-NativePlatform
+generation_control: 0.90
+verification_control: 0.72
+ranking_control: 0.84
+credentialing_control: 0.68

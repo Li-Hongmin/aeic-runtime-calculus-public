@@ -1,0 +1,58 @@
+{
+  "name": "AEIC Full Runtime",
+  "channels": [
+    {
+      "channel": "Education",
+      "artifact": ["Grade", "Assignment"],
+      "target": ["Framing", "Verification", "Reconstruction", "Responsibility"],
+      "coupling": "rho_edu",
+      "recoupling": "C_edu",
+      "verifier": ["OralDefense", "ProcessTrace", "TransferTask"],
+      "failures": ["TargetCollapse", "AgencyAtrophy"]
+    },
+    {
+      "channel": "Publication",
+      "artifact": ["Paper", "Dataset", "Code"],
+      "target": ["Truth", "Novelty", "Validity"],
+      "coupling": "rho_pub",
+      "recoupling": "C_pub",
+      "verifier": ["PeerReview", "Replication", "Certificate"],
+      "failures": ["ProxyDecoupling", "VerificationOverload", "CorpusAutotoxicity"]
+    },
+    {
+      "channel": "Career",
+      "artifact": ["CV", "Citations", "Grants", "Letters"],
+      "target": ["Ability", "Contribution", "Judgment"],
+      "coupling": "rho_career",
+      "recoupling": "C_career",
+      "verifier": ["LiveProblemSolving", "ResearchDefense"],
+      "failures": ["CareerProxyCorruption", "GoodhartCouplingErosion"]
+    }
+  ],
+  "regime": {
+    "regime": "CertifiedWorkflow",
+    "effects": ["increases C_publication", "decreases Gamma_review", "increases PlatformCapture"]
+  },
+  "platform": {
+    "platform": "AI-NativePlatform",
+    "generation_control": 0.82,
+    "verification_control": 0.64,
+    "ranking_control": 0.76,
+    "credentialing_control": 0.58,
+    "dependency": 0.72
+  },
+  "benchmarks": [
+    "education_coupling",
+    "verification_queue",
+    "career_proxy",
+    "platform_capture",
+    "corpus_hygiene",
+    "failure_propagation"
+  ],
+  "initial_failures": ["FM-1", "FM-2", "FM-7", "FM-10"],
+  "simulation": {
+    "scenario": "baseline",
+    "horizon": 8.0,
+    "dt": 0.5
+  }
+}

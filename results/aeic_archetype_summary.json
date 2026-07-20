@@ -1,0 +1,79 @@
+{
+  "ACCESS": {
+    "acr_cross_time": null,
+    "archetype": "High-scale / unequal-access",
+    "code": "ACCESS",
+    "collapse_time": null,
+    "dominant_failure": "career",
+    "final_corpus_reliability": 0.6736,
+    "final_human_capital": 0.6531999999999998,
+    "final_integrity": 0.3553488633612541,
+    "max_acr": 0.5588060753813899
+  },
+  "AUTON_SCI": {
+    "acr_cross_time": null,
+    "archetype": "Autonomous-science testbed",
+    "code": "AUTON_SCI",
+    "collapse_time": null,
+    "dominant_failure": "career",
+    "final_corpus_reliability": 0.86764050029976,
+    "final_human_capital": 0.7669999999999999,
+    "final_integrity": 0.6538082104888963,
+    "max_acr": 0.2429387585563407
+  },
+  "CONTROL": {
+    "acr_cross_time": null,
+    "archetype": "Stable control / target lag",
+    "code": "CONTROL",
+    "collapse_time": null,
+    "dominant_failure": "career",
+    "final_corpus_reliability": 0.8289336469209969,
+    "final_human_capital": 0.744,
+    "final_integrity": 0.593340794578358,
+    "max_acr": 0.19090375536905496
+  },
+  "COORD_SCALE": {
+    "acr_cross_time": null,
+    "archetype": "Coordinated scale-up",
+    "code": "COORD_SCALE",
+    "collapse_time": null,
+    "dominant_failure": "career",
+    "final_corpus_reliability": 0.7303999999999999,
+    "final_human_capital": 0.7472,
+    "final_integrity": 0.561945480200162,
+    "max_acr": 0.3253764111339434
+  },
+  "HIGH_GROWTH": {
+    "acr_cross_time": null,
+    "archetype": "High-growth / low-recoupling",
+    "code": "HIGH_GROWTH",
+    "collapse_time": null,
+    "dominant_failure": "career",
+    "final_corpus_reliability": 0.6592,
+    "final_human_capital": 0.6539999999999999,
+    "final_integrity": 0.33191030322568765,
+    "max_acr": 0.7212755262724666
+  },
+  "PLATFORM": {
+    "acr_cross_time": 12.8,
+    "archetype": "Platform-dominated regime",
+    "code": "PLATFORM",
+    "collapse_time": 5.800000000000001,
+    "dominant_failure": "career",
+    "final_corpus_reliability": 0.5316,
+    "final_human_capital": 0.4939999999999999,
+    "final_integrity": 0.11126061849864353,
+    "max_acr": 1.6939480357352252
+  },
+  "VALIDATION": {
+    "acr_cross_time": null,
+    "archetype": "High-validation infrastructure",
+    "code": "VALIDATION",
+    "collapse_time": null,
+    "dominant_failure": "career",
+    "final_corpus_reliability": 0.9390305399984352,
+    "final_human_capital": 0.7924,
+    "final_integrity": 0.7611782080455008,
+    "max_acr": 0.13718283438796944
+  }
+}

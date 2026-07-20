@@ -1,0 +1,10 @@
+digraph failure_algebra_graph {
+  rankdir=LR;
+  "FM-1 ProxyDecoupling" -> "FM-5 CareerProxyCorruption";
+  "FM-2 TargetDrift" -> "FM-5 CareerProxyCorruption";
+  "FM-3 VerificationOverload" -> "FM-9 LegitimacyCollapse";
+  "FM-4 CorpusAutotoxicity" -> "FM-9 LegitimacyCollapse";
+  "FM-7 PlatformCapture" -> "LegacyInstitutionBypass";
+  "FM-10 ResponsibilityMismatch" -> "LegacyInstitutionBypass";
+  "FM-6 GoodhartErosion" -> "FM-1+ ProxyDecoupling";
+}

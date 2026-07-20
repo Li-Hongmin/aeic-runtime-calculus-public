@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AEIC Benchmark",
+  "type": "object",
+  "required": ["benchmark", "inputs", "outputs", "primary_output", "runtime_target", "synthetic_status"],
+  "properties": {
+    "benchmark": {"type": "string"},
+    "inputs": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "outputs": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "primary_output": {"type": "string"},
+    "runtime_target": {"type": "string"},
+    "synthetic_status": {"type": "boolean"}
+  }
+}

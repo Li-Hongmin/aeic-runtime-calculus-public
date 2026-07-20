@@ -1,0 +1,15 @@
+{
+  "benchmark": "failure_propagation",
+  "input_columns": [
+    "z_edu",
+    "z_corpus",
+    "z_review",
+    "z_career"
+  ],
+  "output_metrics": [
+    "R_AEIC"
+  ],
+  "primary_output": "R_AEIC",
+  "runtime_target": "multiplex failure propagation",
+  "synthetic_status": true
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AEIC Platform",
+  "type": "object",
+  "required": [
+    "platform",
+    "generation_control",
+    "verification_control",
+    "ranking_control",
+    "credentialing_control",
+    "dependency"
+  ],
+  "properties": {
+    "platform": {"type": "string"},
+    "generation_control": {"type": "number"},
+    "verification_control": {"type": "number"},
+    "ranking_control": {"type": "number"},
+    "credentialing_control": {"type": "number"},
+    "dependency": {"type": "number"}
+  }
+}
