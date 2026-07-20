@@ -43,9 +43,10 @@ uv run --frozen pytest -q
 uv run --frozen python scripts/check_manuscript_runtime_sync.py
 ```
 
-The repository includes the reference outputs so that regenerated artifacts can
-be compared directly. All benchmark datasets and simulated worlds are
-synthetic.
+The repository includes reference outputs so regenerated JSON structures and
+discrete values can be compared exactly, while floating-point values are
+compared within `1e-12` across supported operating systems. All benchmark
+datasets and simulated worlds are synthetic.
 
 ## Repository map
 

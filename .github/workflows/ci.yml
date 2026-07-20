@@ -32,11 +32,7 @@ jobs:
             --output-dir "${output_dir}"
           uv run --frozen python scripts/check_manuscript_runtime_sync.py \
             --output-dir "${output_dir}"
-          for artifact in \
-            compiled_runtime.json \
-            type_safety_report.json \
-            failure_report.json \
-            benchmark_report.json \
-            simulation_report.json; do
-            cmp "${output_dir}/${artifact}" "outputs/full_stack/${artifact}"
-          done
+          uv run --frozen python scripts/verify_full_stack_outputs.py \
+            "${output_dir}" \
+            --reference outputs/full_stack \
+            --tolerance 1e-12
